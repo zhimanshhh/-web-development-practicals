@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Himanshu Patel | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="top">
+    <a class="name" href="#home">Himanshu Patel</a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About Me</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Home -->
+    <section id="home" class="hero">
+      <div>
+        <h1>Hi, I'm Himanshu. I like code and chess.</h1>
+        <p>I'm a first-semester computer science student, exploring what I want to build next.</p>
+        <a class="button" href="#projects">See my projects</a>
+      </div>
+      <div class="chess">
+        <div id="board" aria-label="Chessboard with one knight"></div>
+        <p id="board-message" aria-live="polite">Your move. Click a square with a dot.</p>
+      </div>
+    </section>
+
+    <!-- About Me -->
+    <section id="about" class="row">
+      <h2>About Me</h2>
+      <div class="about">
+        <img src="photo.jpg" alt="Photo of Himanshu Patel">
+        <p>
+          I'm studying B.Tech CSE (Core) at Rungta International Skills University in Bhilai.
+          I enjoy coding and chess. Right now I'm trying different areas of technology to find
+          the one I want to go deeper into.
+        </p>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="row">
+      <h2>Education</h2>
+      <ul class="list">
+        <li>
+          <strong>B.Tech CSE (Core)</strong>
+          <span>Rungta International Skills University, Bhilai. 1st semester.</span>
+        </li>
+        <li>
+          <strong>Class 12 (PCM), 2026</strong>
+          <span>Sadhuram Vidya Mandir, Raigarh</span>
+        </li>
+        <li>
+          <strong>Class 10</strong>
+          <span>Sadhuram Vidya Mandir, Raigarh</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="row">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Python</li>
+        <li>Copywriting</li>
+      </ul>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="row">
+      <h2>Projects</h2>
+      <ul class="list">
+        <li>
+          <a href="../task1-introduction/index.html">Introduction page</a>
+          <span>A short page about me, built with HTML.</span>
+        </li>
+        <li>
+          <a href="../task2-registration-form/registration.html">Student registration form</a>
+          <span>A form with a table of students.</span>
+        </li>
+        <li>
+          <a href="../task3-college-webpage/index.html">College webpage</a>
+          <span>A page about my college, styled with CSS.</span>
+        </li>
+        <li>
+          <a href="../task4-calculator/index.html">Calculator</a>
+          <span>Adds, subtracts, multiplies and divides using JavaScript.</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="row">
+      <h2>Contact</h2>
+      <div>
+        <p>Email: <a href="mailto:zhimanshu.007@gmail.com">zhimanshu.007@gmail.com</a></p>
+        <p>
+          <a href="https://github.com/zhimanshhh" target="_blank">GitHub</a><br>
+          <a href="https://www.linkedin.com/in/himanshu-patel-78b768423" target="_blank">LinkedIn</a>
+        </p>
+        <button id="hello-button" class="button" type="button">Say hello</button>
+        <p id="hello-message" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>Made by Himanshu Patel</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
